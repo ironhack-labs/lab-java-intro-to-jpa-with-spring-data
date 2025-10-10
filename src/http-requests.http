@@ -1,0 +1,41 @@
+###
+
+GET http://localhost:8080/customers/customers-by-status/GOLD
+
+###
+
+GET http://localhost:8080/customers/mileage-over-100k
+
+###
+
+GET http://localhost/bookings/3
+
+###
+
+GET http://localhost:8080/bookings/by-flight/1
+
+###
+
+GET http://localhost:8080/bookings/by-customer/1
+
+###
+
+POST http://localhost:8080/customers
+Content-Type: application/json
+
+{
+  "name": "Alice Johnson",
+  "status": "GOLD",
+  "customerMileage": 12000
+}
+
+###
+
+PUT http://localhost:8080/customers/4
+Content-Type: application/json
+
+{
+  "name": "Alice Johnson",
+  "status": "GOLD",
+  "customerMileage": 178902
+}
