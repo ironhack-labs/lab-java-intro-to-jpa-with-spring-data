@@ -1,0 +1,8 @@
+com\ironhack\labjpa\enums\CustomerStatus.class
+com\ironhack\labjpa\LabJpaApplication.class
+com\ironhack\labjpa\model\Flight.class
+com\ironhack\labjpa\repository\FlightBookingRepository.class
+com\ironhack\labjpa\model\FlightBooking.class
+com\ironhack\labjpa\repository\FlightRepository.class
+com\ironhack\labjpa\model\Customer.class
+com\ironhack\labjpa\repository\CustomerRepository.class
